@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "CozyComfort.SellerApi.Controllers.CustomerOrdersController",
+    "Method": "Create",
+    "RelativePath": "api/CustomerOrders",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CozyComfort.SellerApi.DTO.CreateCustomerOrderDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "CozyComfort.SellerApi.DTO.CustomerOrderReadDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CozyComfort.SellerApi.Controllers.CustomerOrdersController",
+    "Method": "GetAll",
+    "RelativePath": "api/CustomerOrders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CozyComfort.SellerApi.Controllers.CustomerOrdersController",
+    "Method": "GetById",
+    "RelativePath": "api/CustomerOrders/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

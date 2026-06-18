@@ -1,0 +1,66 @@
+﻿@model List<CozyComfort.SellerClient.Models.CustomerOrderHistoryViewModel>
+@{
+    ViewData["Title"] = "Order History";
+    string error = ViewBag.Error as string ?? "";
+}
+
+<section class="card">
+    <h1 class="title">📄 Order History</h1>
+    <p class="subtle">All orders saved in SellerApi database.</p>
+
+    @if (!string.IsNullOrWhiteSpace(error))
+    {
+        <div class="alert alert-danger">⚠️ @error</div>
+    }
+
+    @if (Model == null || Model.Count == 0)
+    {
+        <div class="alert alert-warn">No orders found.</div>
+    }
+    else
+    {
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order</th>
+                        <th>Seller</th>
+                        <th>Blanket</th>
+                        <th>Qty</th>
+                        <th>Status</th>
+                        <th>ETA</th>
+                        <th>Dist Order</th>
+                        <th>Created</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var o in Model)
+                {
+                    var st = (o.Status ?? "").ToLower();
+                    var badge =
+                        st == "confirmed" ? "badge-confirmed" :
+                        st == "backordered" ? "badge-backordered" :
+                        st == "failed" ? "badge-failed" : "badge-pending";
+
+                    <tr>
+                        <td><b>#@o.Id</b></td>
+                        <td>@o.SellerId</td>
+                        <td>@o.BlanketId</td>
+                        <td>@o.Qty</td>
+                        <td><span class="badge @badge">@o.Status</span></td>
+                        <td>@o.Eta</td>
+                        <td>@o.DistributorOrderId</td>
+                        <td>@o.CreatedAt</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    }
+
+    <div style="margin-top:14px;">
+        <a href="/Orders/Create" class="btn" style="max-width:220px; display:inline-block; text-align:center;">
+            ➕ New Order
+        </a>
+    </div>
+</section>

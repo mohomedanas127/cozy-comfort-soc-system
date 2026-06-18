@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CozyComfort.SellerClient/1.0.0": {
+        "runtime": {
+          "CozyComfort.SellerClient.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CozyComfort.SellerClient/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

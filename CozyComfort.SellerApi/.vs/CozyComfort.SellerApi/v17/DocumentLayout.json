@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\services\\distributorclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\services\\distributorclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\model\\customerorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\model\\customerorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\dto\\customerorderreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\dto\\customerorderreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\dto\\createcustomerorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\dto\\createcustomerorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\controllers\\customerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\controllers\\customerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|c:\\users\\hp\\onedrive\\desktop\\new\\soc\\cozycomfort.sellerapi\\cozycomfort.sellerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{463648C0-A496-4CE8-90E7-D748CA671251}|CozyComfort.SellerApi\\CozyComfort.SellerApi.csproj|solutionrelative:cozycomfort.sellerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateCustomerOrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\DTO\\CreateCustomerOrderDTO.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\DTO\\CreateCustomerOrderDTO.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\DTO\\CreateCustomerOrderDTO.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\DTO\\CreateCustomerOrderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:52:40.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:52:00.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerOrderReadDTO.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\DTO\\CustomerOrderReadDTO.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\DTO\\CustomerOrderReadDTO.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\DTO\\CustomerOrderReadDTO.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\DTO\\CustomerOrderReadDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:52:57.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerOrder.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Model\\CustomerOrder.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\Model\\CustomerOrder.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Model\\CustomerOrder.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\Model\\CustomerOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:52:20.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DistributorClient.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Services\\DistributorClient.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\Services\\DistributorClient.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Services\\DistributorClient.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\Services\\DistributorClient.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:53:16.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Program.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Program.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:51:38.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Controllers\\CustomerOrdersController.cs",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\Controllers\\CustomerOrdersController.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\Controllers\\CustomerOrdersController.cs",
+              "RelativeToolTip": "CozyComfort.SellerApi\\Controllers\\CustomerOrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:53:38.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CozyComfort.SellerApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\new\\Soc\\CozyComfort.SellerApi\\CozyComfort.SellerApi\\appsettings.json",
+              "RelativeToolTip": "CozyComfort.SellerApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T15:51:13.935Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

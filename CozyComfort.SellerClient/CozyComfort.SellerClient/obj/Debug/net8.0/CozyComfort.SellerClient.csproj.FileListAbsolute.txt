@@ -1,0 +1,102 @@
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.runtime.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.endpoints.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.exe
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.deps.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\bundle\CozyComfort.SellerClient.styles.css
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\projectbundle\CozyComfort.SellerClient.bundle.scp.css
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\refint\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\ref\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.endpoints.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.runtime.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.exe
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.deps.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\bundle\CozyComfort.SellerClient.styles.css
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\projectbundle\CozyComfort.SellerClient.bundle.scp.css
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\refint\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\new\Soc\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\ref\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.endpoints.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.staticwebassets.runtime.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.exe
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.deps.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.runtimeconfig.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\bin\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.RazorAssemblyInfo.cs
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\bundle\CozyComfort.SellerClient.styles.css
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\scopedcss\projectbundle\CozyComfort.SellerClient.bundle.scp.css
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\refint\CozyComfort.SellerClient.dll
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.pdb
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\CozyComfort.SellerClient.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Documents\Soc Project\CozyComfort.SellerClient\CozyComfort.SellerClient\obj\Debug\net8.0\ref\CozyComfort.SellerClient.dll

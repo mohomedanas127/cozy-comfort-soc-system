@@ -1,0 +1,45 @@
+﻿@model CozyComfort.SellerClient.Models.OrderResultViewModel
+@{
+    ViewData["Title"] = "Order Result";
+    var st = (Model?.Status ?? "").ToLower();
+    var badge =
+        st == "confirmed" ? "badge-confirmed" :
+        st == "backordered" ? "badge-backordered" :
+        st == "failed" ? "badge-failed" : "badge-pending";
+}
+
+<section class="card" style="max-width: 850px;">
+    <h1 class="title">🧾 Order Result</h1>
+    <p class="subtle">This response came from SellerApi + DistributorApi.</p>
+
+    @if (Model == null)
+    {
+        <div class="alert alert-warn">No result received.</div>
+    }
+    else
+    {
+        <div class="alert alert-info">
+            Status: <span class="badge @badge">@Model.Status</span>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <tbody>
+                    <tr><th>Seller Order ID</th><td>@Model.OrderId</td></tr>
+                    <tr><th>Distributor Order ID</th><td>@Model.DistributorOrderId</td></tr>
+                    <tr><th>ETA</th><td>@Model.Eta</td></tr>
+                    <tr><th>Message</th><td>@Model.Message</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
+            <a class="nav-links a" href="/Orders/Create" style="display:inline-block; padding:10px 12px; border-radius:14px; border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.10);">
+                🔄 New Order
+            </a>
+            <a class="nav-links a" href="/Orders/History" style="display:inline-block; padding:10px 12px; border-radius:14px; border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.10);">
+                📄 History
+            </a>
+        </div>
+    }
+</section>

@@ -1,0 +1,62 @@
+﻿@model CozyComfort.SellerClient.Models.CreateOrderViewModel
+@using CozyComfort.SellerClient.Models
+@{
+    ViewData["Title"] = "Place Order";
+    var blankets = ViewBag.Blankets as List<BlanketViewModel> ?? new List<BlanketViewModel>();
+    string error = ViewBag.Error as string ?? "";
+}
+
+<div class="card">
+    <div class="title">Place Customer Order</div>
+    <div class="subtle">Create a new order for a blanket.</div>
+
+    @if (!string.IsNullOrWhiteSpace(error))
+    {
+        <div class="alert alert-danger">@error</div>
+    }
+
+    <form method="post" id="orderForm" class="form-grid">
+
+        <div>
+            <label>Seller ID</label>
+            <input asp-for="SellerId" />
+        </div>
+
+        <div>
+            <label>Distributor ID</label>
+            <input asp-for="DistributorId" />
+        </div>
+
+        <div class="full">
+            <label>Select Blanket</label>
+            <select asp-for="BlanketId">
+                <option value="0">-- Select --</option>
+                @foreach (var b in blankets)
+                {
+                    <option value="@b.Id">@b.ModelName - @b.Material - @b.Size</option>
+                }
+            </select>
+        </div>
+
+        <div>
+            <label>Quantity</label>
+            <input asp-for="Qty" type="number" min="1" />
+        </div>
+
+        <div>
+            <label>&nbsp;</label>
+            <button id="btnSubmit" type="submit" class="btn">Place Order</button>
+        </div>
+
+    </form>
+</div>
+
+@section Scripts {
+<script>
+    const form = document.getElementById("orderForm");
+    const btn = document.getElementById("btnSubmit");
+    form.addEventListener("submit", function () {
+        setLoading(btn, true);
+    });
+</script>
+}

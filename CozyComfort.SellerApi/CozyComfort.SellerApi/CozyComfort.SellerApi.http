@@ -1,0 +1,6 @@
+@CozyComfort.SellerApi_HostAddress = http://localhost:5147
+
+GET {{CozyComfort.SellerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

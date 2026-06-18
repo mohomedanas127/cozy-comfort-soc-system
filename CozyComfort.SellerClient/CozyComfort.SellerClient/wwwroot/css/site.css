@@ -1,0 +1,246 @@
+:root {
+    --bg1: #0e1220;
+    --bg2: #151a30;
+    --card: #1c2238;
+    --border: rgba(255,255,255,0.18);
+    --text: #ffffff;
+    --muted: rgba(255,255,255,0.70);
+    --primary1: #6a5cff;
+    --primary2: #35c6ff;
+    --ok: #2ecc71;
+    --warn: #f1c40f;
+    --bad: #ff5a73;
+    --info: #4aa3ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg1), var(--bg2));
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--primary1), var(--primary2));
+    padding: 14px 0;
+}
+
+.navbar-inner {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.nav-links a {
+    margin-left: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    font-size: 14px;
+}
+
+    .nav-links a:hover {
+        background: rgba(255,255,255,0.25);
+    }
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.footer {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+.title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtle {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+input,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background-color: #1c2238;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+    input::placeholder {
+        color: rgba(255,255,255,0.6);
+    }
+
+    input:focus,
+    select:focus {
+        outline: none;
+        border-color: var(--primary2);
+        box-shadow: 0 0 0 3px rgba(53,198,255,0.25);
+    }
+
+   
+    select option {
+        background-color: #1c2238;
+        color: #ffffff;
+    }
+
+
+.btn {
+    background: linear-gradient(90deg, var(--primary1), var(--primary2));
+    border: none;
+    padding: 11px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+    .btn:hover {
+        opacity: 0.9;
+    }
+
+    .btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+
+.alert {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.alert-danger {
+    background: rgba(255,90,115,0.15);
+}
+
+.alert-info {
+    background: rgba(74,163,255,0.15);
+}
+
+.alert-ok {
+    background: rgba(46,204,113,0.15);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+}
+
+th {
+    text-align: left;
+    font-weight: 600;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.badge-confirmed {
+    background: rgba(46,204,113,0.25);
+}
+
+.badge-backordered {
+    background: rgba(241,196,15,0.25);
+}
+
+.badge-failed {
+    background: rgba(255,90,115,0.25);
+}
+
+.badge-pending {
+    background: rgba(74,163,255,0.25);
+}
+
+
+.spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    display: inline-block;
+    animation: spin 1s linear infinite;
+    margin-right: 6px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
